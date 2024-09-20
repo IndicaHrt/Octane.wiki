@@ -23,12 +23,6 @@ Join our development and support server to get help, suggest features, or just c
 - `/leaderboard` - Check the top players in the server.
 - `/cooldowns` - View various ways to earn rewards and when they reset.
 
-## Navigation
-
-- [**Game Features**](GAME_FEATURES_LINK)
-- [**Commands**](COMMANDS_LINK)
-- [**FAQs**](FAQ_LINK)
-
 ## Support
 
 If you need help or have any questions, feel free to reach out on our [Discord server](https://discord.gg/yWEDMWd4AN).
