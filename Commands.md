@@ -32,6 +32,10 @@ Welcome to the Octane Bot Commands Wiki! Below you will find detailed descriptio
 - **Description:** View any car parts you have found, and the estimated value.
 - **Usage:** `/inventory`
 
+### /phone
+- **Description:** Open your phone to access apps like Contacts, Messages, and more. Used to receive messages from NPCs and system.
+- **Usage:** `/phone`
+
 ### /crew
 - **Description:** You can join or create a crew. Crews offer bonuses through the Crew Tokens earned in donations. There are several subcommands to manage crews.
 - **Usage:** `/crew <create / settings / list / join / info / leave / disband / kick / promote / demote / donate / upgrade>`
@@ -42,12 +46,8 @@ Welcome to the Octane Bot Commands Wiki! Below you will find detailed descriptio
 
 ## Economy Commands
 
-### /buy <item> [quantity: Amount]
-- **Description:** Purchase items from the store.
-- **Usage:** `/buy <ItemName> [Quantity]`
-
 ### /store
-- **Description:** Display available items in the store, purchase with /buy command.
+- **Description:** Display available items in the store, with a selector menu to purchase items.
 - **Usage:** `/store`
 
 ### /dealer
@@ -133,5 +133,9 @@ Welcome to the Octane Bot Commands Wiki! Below you will find detailed descriptio
 ### /top
 - **Description:** View the top guilds.
 - **Usage:** `/top <XP / Coins>`
+
+### /group
+- **Description:** Create a small group with a friend to race together against AI.
+- **Usage:** `/group <invite> <Player>` 
 
 Each command may have additional subcommands and options, detailed further in specific command sections or sub-pages.
