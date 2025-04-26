@@ -21,3 +21,7 @@ The shrine allows for managing blessings—stat bonuses granted to players. Here
 - - Players have 5 blessing slots, with each new blessing assigned to the next available slot.
 - - Blessings can be locked to prevent them from being replaced, allowing players to customize their stat boosts.
 - - Each contribution of feast supplies to the shrine grants XP, improving the shrine's level and enhancing the potency of future blessings.
+
+![image](https://github.com/user-attachments/assets/9f49ed40-5cd5-4dce-87ae-4bd9781e040f)
+![image](https://github.com/user-attachments/assets/4843fee1-c955-403f-9b49-2ab2d50de855)
+
