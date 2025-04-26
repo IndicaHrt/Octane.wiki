@@ -8,6 +8,7 @@ A minigame that allows players to visit the Junkyard and retrieve loot, in the f
 - Damaged: `20%` - 25% of base value
 - Usable: `1%` - 100% of base value *-Player's luck stat adds to the odds of getting usable parts*
 
+![image](https://github.com/user-attachments/assets/a1cf6063-f1a6-48fc-bae4-9c890f87612d)
 
 ## Upgrades
 Each car part enhances specific stats of your vehicle, which can influence the vehicle's performance in races. Below is a detailed breakdown of each part and its effects on vehicle attributes:
