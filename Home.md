@@ -21,7 +21,6 @@ The bot is still very new and under development, during this beta phase you may 
 
 ## Quick Start
 
-Invite Bot
 Invite Octane Bot to your server by [clicking here](https://discord.com/oauth2/authorize?client_id=1261549898080452638&permissions=562952369728576&scope=bot%20applications.commands).
 
 :green_circle: **How to start?**
