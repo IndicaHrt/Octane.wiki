@@ -1,24 +1,3 @@
-# Welcome to OctaneRPG!
-
-What is Octane?
-Octane is a discord game bot that offers a gaming experience where players can buy, customize, and race vehicles, level up, participate in multiplayer races, and earn rewards immersed in a developing world
-
-🟢 Features
-* 🔸 Over 20 cars to own and upgrade with various parts!
-* 🔸 Level Progression
-* 🔸 Idle Rewards
-* 🔸 PvE Racing
-* 🔸 NPC Conversations and Reputation
-* 🔸 PvP Practice Races (Battles coming soon!)
-* 🔸 Crews
-* 🔸 Minigames
-* 🔸 Phone System
-* 🔸 And more!
-
-The bot is still very new and under development, during this beta phase you may experience profile resets if necessary. Beta testers will receive rewards through resets if they occur.
-
-***
-
 ## Quick Start
 
 Invite Octane Bot to your server by [clicking here](https://discord.com/oauth2/authorize?client_id=1261549898080452638&permissions=562952369728576&scope=bot%20applications.commands).
